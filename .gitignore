@@ -1,0 +1,27 @@
+# Keep local material outside the published notebook.
+private/
+.local/
+.env
+.env.*
+*.key
+*.pem
+*.p12
+credentials*.json
+client_secret*.json
+token*.json
+*.sqlite*
+*.zip
+*.xlsx
+*.csv
+*.ics
+
+# Editor state, caches and local settings
+.obsidian/
+.trash/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+__pycache__/
+.venv/
+node_modules/

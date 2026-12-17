@@ -1,0 +1,25 @@
+name: Question or correction
+description: Flag an unanswered question, outdated note or broken example.
+body:
+  - type: markdown
+    attributes:
+      value: Check repository visibility first. Omit private details and access links.
+  - type: input
+    id: page
+    attributes:
+      label: Which page or topic?
+      placeholder: projects/README.md
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: What is unclear or needs to change?
+      description: Include the question or suggested correction and what depends on it.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: What supports this?
+      description: Include a safe source and date or describe what remains unverified.
